@@ -1,3 +1,9 @@
+# Grupo
+Identificação do grupo:<br>
+Leonardo Biaggiotti Beloti, 10390339<br>
+ Lucas Iudi Corregliano Gallinari, 10389472<br>
+ Yiou Wu, 10388769<br>
+
 # Alteração para rotação
 
 O que deve ser alterado é os parâmetros da função glm_rotate, esses parâmetros foram descritos na linha 145 “float rx = 0.0f, ry = 0.0f, rz = 0.0f” ,é apenas necessário alterar o número de rx,ry, e rz, para qualquer número diferente de 0. Fazendo isso a função glm_rotate localizado nas linhas 156, 157 e  158, vão fazer o cubo girar.Se por exemplo nós alterássemos essas variáveis para:<br> <br> 
