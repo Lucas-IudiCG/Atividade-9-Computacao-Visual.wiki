@@ -17,6 +17,11 @@ As faces do cubo que se encontrar entre os vértices terão valores transitório
 <br> 
 deste jeito o cubo seria monocromático de cor vermelha.<br> 
 
+
+# Código:
+
+caso queira ver como ficou o resultado com essas alterações basta clicar no link:
+
 # Fontes
 
 # Rotação:
