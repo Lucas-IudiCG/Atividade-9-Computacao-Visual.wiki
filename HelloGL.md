@@ -20,7 +20,8 @@ deste jeito o cubo seria monocromático de cor vermelha.<br>
 
 # Código:
 
-caso queira ver como ficou o resultado com essas alterações basta clicar no link:
+caso queira ver como ficou o resultado com essas alterações basta clicar no link: https://github.com/Lucas-IudiCG/Atividade-9-Computacao-Visual/blob/main/Atividade9.c <br>
+para ver essas alterações que apesar de simples altera o comportamento do código.
 
 # Fontes
 
