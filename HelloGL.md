@@ -1,16 +1,23 @@
+#Alteração para rotação
 
 O que deve ser alterado é os parâmetros da função glm_rotate, esses parâmetros foram descritos na linha 145 “float rx = 0.0f, ry = 0.0f, rz = 0.0f” ,é apenas necessário alterar o número de rx,ry, e rz, para qualquer número diferente de 0. Fazendo isso a função glm_rotate localizado nas linhas 156, 157 e  158, vão fazer o cubo girar.Se por exemplo nós alterássemos essas variáveis para:
 float rx = 180.0f, ry = 90.0f, rz = 30.0f;
 o eixo x, giraria 180 radianos o eixo y, 90 radianos e o eixo z 30 radianos.
 
+#fonte
+
 https://open.gl/transformations#:~:text=The%20glm%3A%3Arotate%20function,want%20to%20rotate%20points%20around.
+
+#Cores do Cubo
 
 O que faz o cubo ter varias cores é o Glfloat colors[], que define as cores que posteriormente será mapeado no vetor  GLfloat vertices[], de forma que vértices[0] é mapeado a colors[0], então a vértice[0]= {0.0,0.5,0.0}, teria uma color[0]= {1,0,0}, ou seja, vermelho.
 As faces do cubo que se encontrar entre os vértices terão valores transitórios entre as cores fornecidas, gerando um cubo colorido contendo varias variações das variáveis cores. É possível fazer o cubo ficar monocromático se todas as cores forem iguais, alterando a matriz para, por exemplo:
+    
     GLfloat colors[] = {
         1.0f, 0.0f, 0.0f,
         1.0f, 0.0f, 0.0f,
         1.0f, 0.0f, 0.0f,
     };
-, deste jeito o cubo seria monocromático de cor vermelha.
+
+deste jeito o cubo seria monocromático de cor vermelha.
 Referência slides aula 13.
