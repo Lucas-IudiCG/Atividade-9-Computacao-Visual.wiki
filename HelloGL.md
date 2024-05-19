@@ -1,7 +1,7 @@
 # Alteração para rotação
 
 O que deve ser alterado é os parâmetros da função glm_rotate, esses parâmetros foram descritos na linha 145 “float rx = 0.0f, ry = 0.0f, rz = 0.0f” ,é apenas necessário alterar o número de rx,ry, e rz, para qualquer número diferente de 0. Fazendo isso a função glm_rotate localizado nas linhas 156, 157 e  158, vão fazer o cubo girar.Se por exemplo nós alterássemos essas variáveis para:<br> <br> 
-float rx = 180.0f, ry = 90.0f, rz = 30.0f;<br> <br> 
+float rx = 180.0f, ry = 90.0f, rz = 45.0f;<br> <br> 
 O eixo x, giraria 180 radianos o eixo y, 90 radianos e o eixo z 30 radianos.
 
 # Cores do Cubo
